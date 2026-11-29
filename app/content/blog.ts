@@ -5,6 +5,9 @@ export const visiblePosts = process.env.NODE_ENV === "production"
   ? blogPosts.filter((post) => !post.draft)
   : blogPosts;
 
+// The blog is hidden (menu, sitemap, /blog) until the first post is published (user, 2026-11-28).
+export const blogOpen = visiblePosts.length > 0;
+
 export function getPost(slug: string) {
   return visiblePosts.find((post) => post.slug === slug);
 }

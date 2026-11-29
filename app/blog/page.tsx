@@ -1,5 +1,6 @@
+import { notFound } from "next/navigation";
 import { BlogCard } from "../BlogCard";
-import { blogIntro, site, visiblePosts } from "../content";
+import { blogIntro, blogOpen, site, visiblePosts } from "../content";
 import { buildPageMetadata } from "../metadata";
 
 export const metadata = buildPageMetadata({
@@ -9,6 +10,7 @@ export const metadata = buildPageMetadata({
 });
 
 export default function BlogPage() {
+  if (!blogOpen) notFound();
   return (
     <main className="shell page-top">
       <header className="page-head measure">

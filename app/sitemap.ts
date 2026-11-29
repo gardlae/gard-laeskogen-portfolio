@@ -1,10 +1,10 @@
 import type { MetadataRoute } from "next";
-import { publicProjects, site, visiblePosts } from "./content";
+import { blogOpen, publicProjects, site, visiblePosts } from "./content";
 import { researchPage } from "./research/research-page";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-11-18");
-  const pages = ["", "/portfolio", "/blog", "/cv", ...(researchPage.publish ? ["/research"] : [])];
+  const pages = ["", "/portfolio", ...(blogOpen ? ["/blog"] : []), "/cv", ...(researchPage.publish ? ["/research"] : [])];
 
   return [
     ...pages.map((path, index) => ({
