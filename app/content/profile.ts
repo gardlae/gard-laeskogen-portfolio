@@ -22,7 +22,7 @@ export const site: SiteConfig = {
 export const intro: string[] = [
   "I'm a visiting graduate student at UC Berkeley, working on learned world models for drone control. My question: how much does the small computer a drone carries decide how well it flies? At home I study Cybernetics and Robotics at NTNU.",
   "Before Berkeley I co-founded a UAV unit in the Norwegian Armed Forces and coordinated its R&D branch. I have built or modified more than 20 drone configurations. This summer I wrote computer-vision software for a counter-UAS startup in the UK.",
-  "I'm an active runner and always happy to go for a social run, any time.",
+  "I'm an active runner and always happy to go for a social run.",
 ];
 
 export const recruiterOverview = {
