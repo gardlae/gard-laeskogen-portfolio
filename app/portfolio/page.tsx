@@ -15,7 +15,7 @@ export default function PortfolioPage() {
         <h1>Portfolio</h1>
         <p>
           Things I have built at school, at work and in my free time. What I am exploring at Berkeley has its own
-          page: <a href="/research">Exploration</a>.
+          page: <a href="/research">Research</a>.
         </p>
       </header>
 
