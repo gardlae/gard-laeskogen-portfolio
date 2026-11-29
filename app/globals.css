@@ -226,13 +226,13 @@ main { display: block; }
 /* Photo and planner share the top edge; the planner is the smaller, right-hand column (user, 2026-11-28) */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 36px 48px;
   align-items: start;
   padding-top: 56px;
 }
 
-.hero .planner { justify-self: end; width: 100%; max-width: 420px; }
+.hero .planner { justify-self: end; width: 100%; max-width: 560px; }
 
 /* in the narrow column the four computers share the width evenly */
 .hero .planner-switch { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }

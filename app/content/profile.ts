@@ -20,7 +20,7 @@ export const site: SiteConfig = {
 
 // Homepage introduction, under the contact links. Shortened at the user's request (2026-11-28); facts follow the CV of 2026-11-18.
 export const intro: string[] = [
-  "I'm a visiting graduate student at UC Berkeley, researching learned world models for drone control. My question: how much does the small computer a drone carries decide how well it flies? At home I study Cybernetics and Robotics at NTNU.",
+  "I'm a visiting graduate student at UC Berkeley, working on learned world models for drone control. My question: how much does the small computer a drone carries decide how well it flies? At home I study Cybernetics and Robotics at NTNU.",
   "Before Berkeley I co-founded a UAV unit in the Norwegian Armed Forces and coordinated its R&D branch. I have built or modified more than 20 drone configurations. This summer I wrote computer-vision software for a counter-UAS startup in the UK.",
   "I still race: I won the Berkeley Trail Adventure 50 km in August 2026 and my class at the Trondheim Marathon. I grew up working in my family's hotel, Sundvolden.",
 ];

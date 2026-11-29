@@ -192,14 +192,12 @@ export function PlannerHero() {
 
   return (
     <figure className="planner">
-      {/* Context for the toy: what it shows and how it ties to the research (user, 2026-11-28) */}
+      {/* Context for the toy and how it ties to the current work (user, 2026-11-28: short, and "research" sparingly) */}
       <div className="planner-head">
-        <p className="planner-kicker">My current research, as a toy</p>
-        <p className="planner-title">A drone that plans by imagining the future, on the computer it carries</p>
+        <p className="planner-kicker">What I&rsquo;m working on</p>
+        <p className="planner-title">A drone that plans by imagining the future</p>
         <p className="planner-lead">
-          A learned world model lets the drone predict where each possible move takes it. It flies the best one. Switch to a
-          smaller computer below: fewer futures fit in time, plans arrive late, and the drone loses the target. My research
-          measures exactly this on real computers. <a href="/research">See the research →</a>
+          Pick a smaller computer and watch it lose the target. I measure this on real hardware. <a href="/research">See how →</a>
         </p>
       </div>
       <div className="planner-stage">
@@ -233,10 +231,8 @@ export function PlannerHero() {
         </p>
       </div>
       <figcaption>
-        A toy drone planning live in your browser. Every step it tries {computer.samples} possible futures (thin lines) and
-        flies the best. Orange marks a late plan. Steer the target with your pointer. Watts are rough power draw, and the
-        planner settings are illustrative. Drone 2027 is a projection: NVIDIA&rsquo;s Jetson Orin Nano 2, due in the first half
-        of 2027 and claimed to run inference twice as fast, with a leaner world model.
+        A toy, running live in your browser. Thin lines are the {computer.samples} futures it tries each step, and orange marks a
+        late plan. Steer the target with your pointer. Drone 2027 is a projection for NVIDIA&rsquo;s next Jetson.
       </figcaption>
     </figure>
   );
