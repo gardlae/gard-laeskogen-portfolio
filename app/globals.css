@@ -226,8 +226,8 @@ main { display: block; }
 /* Photo and planner share the top edge; the planner is the smaller, right-hand column (user, 2026-11-28) */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: 36px 56px;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 36px 48px;
   align-items: start;
   padding-top: 56px;
 }
@@ -243,7 +243,7 @@ main { display: block; }
   .hero .planner-switch { grid-template-columns: 1fr 1fr; }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 760px) {
   .hero { grid-template-columns: 1fr; padding-top: 40px; }
   .hero .planner { justify-self: stretch; max-width: none; }
 }
