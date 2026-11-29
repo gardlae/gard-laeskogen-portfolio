@@ -24,15 +24,18 @@ function formatSpan({ start, end }: SummaryRow) {
   return start === end ? start : `${start} – ${end}`;
 }
 
-// One row per role, each with its own years, newest first.
+// The role shown first, above the newest-first order (user, 2026-11-28).
+const LEAD_ROLE = "Lead R&D Engineer, UAV Unit";
+
+// One row per role, each with its own years, newest first. The research has its own section above, so it is not repeated here.
 function ExperienceSummary() {
   const rows: SummaryRow[] = [
-    ...research.map((item) => ({ ...yearSpan(item.period), role: "Independent research", place: item.place })),
     ...professionalExperience.map((item) => ({ ...yearSpan(item.period), role: item.role, place: item.place })),
     ...leadershipAndActivities.slice(0, 2).map((item) => ({ ...yearSpan(item.period), role: item.role, place: item.place.split(" - ")[0] })),
   ];
   // "present" sorts after any year
-  rows.sort((a, b) => b.end.localeCompare(a.end) || b.start.localeCompare(a.start));
+  rows.sort((a, b) => Number(b.role === LEAD_ROLE) - Number(a.role === LEAD_ROLE)
+    || b.end.localeCompare(a.end) || b.start.localeCompare(a.start));
 
   return (
     <ul className="timeline measure">
@@ -66,13 +69,12 @@ export default function Home() {
             <li><a href={site.github} rel="noreferrer" target="_blank">GitHub</a></li>
             <li><a href="/Gard-Laeskogen-CV.pdf" rel="noreferrer" target="_blank">CV (PDF)</a></li>
           </ul>
+          <div className="intro-text">
+            {intro.map((paragraph) => <p key={paragraph.slice(0, 32)}>{paragraph}</p>)}
+          </div>
         </div>
         <PlannerHero />
       </section>
-
-      <div className="intro-text measure">
-        {intro.map((paragraph) => <p key={paragraph.slice(0, 32)}>{paragraph}</p>)}
-      </div>
 
       <section className="section" aria-labelledby="research-title">
         <div className="section-head">

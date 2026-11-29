@@ -192,6 +192,16 @@ export function PlannerHero() {
 
   return (
     <figure className="planner">
+      {/* Context for the toy: what it shows and how it ties to the research (user, 2026-11-28) */}
+      <div className="planner-head">
+        <p className="planner-kicker">My current research, as a toy</p>
+        <p className="planner-title">A drone that plans by imagining the future, on the computer it carries</p>
+        <p className="planner-lead">
+          A learned world model lets the drone predict where each possible move takes it. It flies the best one. Switch to a
+          smaller computer below: fewer futures fit in time, plans arrive late, and the drone loses the target. My research
+          measures exactly this on real computers. <a href="/research">See the research →</a>
+        </p>
+      </div>
       <div className="planner-stage">
         <canvas
           aria-label="A drone following a moving target by trying many possible futures each step and flying the best one"
@@ -223,11 +233,10 @@ export function PlannerHero() {
         </p>
       </div>
       <figcaption>
-        A toy drone planning live in your browser: every step it tries {computer.samples} possible futures (thin lines) and
-        flies the best; orange marks a late plan. Steer the target with your pointer and switch computers to see what a
-        smaller one costs. Watts are rough power draw; the planner settings are illustrative, and the real measurements are
-        on <a href="/research">the Research page</a>. Drone 2027 is a projection: NVIDIA&rsquo;s Jetson Orin Nano 2, due
-        in the first half of 2027 and claimed to run inference twice as fast, with a leaner world model.
+        A toy drone planning live in your browser. Every step it tries {computer.samples} possible futures (thin lines) and
+        flies the best. Orange marks a late plan. Steer the target with your pointer. Watts are rough power draw, and the
+        planner settings are illustrative. Drone 2027 is a projection: NVIDIA&rsquo;s Jetson Orin Nano 2, due in the first half
+        of 2027 and claimed to run inference twice as fast, with a leaner world model.
       </figcaption>
     </figure>
   );

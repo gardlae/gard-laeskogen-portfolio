@@ -7,6 +7,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const mediaDirectory = join(root, "public", "media");
 const widths = [640, 768, 1280];
 const sources = [
+  "gard-laeskogen-portrait.jpg",
   "family-business-portrait.jpg",
   "family-business.jpg",
   "distributed-elevator-system.jpg",

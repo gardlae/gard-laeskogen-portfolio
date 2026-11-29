@@ -251,13 +251,21 @@ main { display: block; }
   font-weight: 600;
 }
 
-.intro-text { margin-top: 56px; }
+.intro-text { margin-top: 22px; max-width: var(--measure); font-size: 16px; line-height: 1.6; }
 
-.intro-text p + p { margin-top: 1em; }
+.intro-text p + p { margin-top: .8em; }
 
 /* The live planner */
 
 .planner { margin: 0; }
+
+.planner-head { margin-bottom: 14px; }
+
+.planner-kicker { color: var(--signal); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+
+.planner-title { margin-top: 6px; color: var(--ink); font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.25; }
+
+.planner-lead { margin-top: 8px; color: var(--soft); font-size: 15px; line-height: 1.55; }
 
 .planner-stage {
   overflow: hidden;
