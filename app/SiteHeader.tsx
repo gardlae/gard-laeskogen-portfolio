@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { visiblePosts } from "./content/blog";
 
 // /research is a generated HTML page served by a route handler, so it gets a plain link
 // (a full page load) rather than client-side navigation.
@@ -10,7 +11,7 @@ const navigation = [
   { href: "/portfolio", label: "Portfolio", match: ["/portfolio", "/projects"], plain: false },
   { href: "/blog", label: "Blog", match: ["/blog"], plain: false },
   { href: "/cv", label: "CV", match: ["/cv"], plain: false },
-];
+].filter((item) => item.href !== "/blog" || visiblePosts.length > 0); // no Blog until the first post, as on /research
 
 export function SiteHeader() {
   const pathname = usePathname();
