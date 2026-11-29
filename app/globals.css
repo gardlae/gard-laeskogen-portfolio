@@ -223,16 +223,29 @@ main { display: block; }
 
 /* Homepage opening: name and links beside the live planner, the introduction below */
 
+/* Photo and planner share the top edge; the planner is the smaller, right-hand column (user, 2026-11-28) */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  gap: 36px 64px;
-  align-items: center;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 36px 56px;
+  align-items: start;
   padding-top: 56px;
+}
+
+.hero .planner { justify-self: end; width: 100%; max-width: 420px; }
+
+/* in the narrow column the four computers share the width evenly */
+.hero .planner-switch { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }
+
+.hero .planner-switch button { padding: 6px 4px; font-size: 13px; }
+
+@media (max-width: 560px) {
+  .hero .planner-switch { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; padding-top: 40px; }
+  .hero .planner { justify-self: stretch; max-width: none; }
 }
 
 .hero h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); line-height: 1.04; }
@@ -263,9 +276,9 @@ main { display: block; }
 
 .planner-kicker { color: var(--signal); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 
-.planner-title { margin-top: 6px; color: var(--ink); font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.25; }
+.planner-title { margin-top: 6px; color: var(--ink); font-family: var(--font-serif); font-size: 1.1rem; line-height: 1.25; }
 
-.planner-lead { margin-top: 8px; color: var(--soft); font-size: 15px; line-height: 1.55; }
+.planner-lead { margin-top: 6px; color: var(--soft); font-size: 14px; line-height: 1.55; }
 
 .planner-stage {
   overflow: hidden;
