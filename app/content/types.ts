@@ -133,6 +133,8 @@ export type ResearchItem = {
   question?: string;
   plain?: string;
   status?: string;
+  /** The public code repository, linked from the card. */
+  repo?: string;
 };
 
 export type BlogPost = {

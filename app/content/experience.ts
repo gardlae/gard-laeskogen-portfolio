@@ -18,10 +18,12 @@ export const research: ResearchItem[] = [
     summary: "Studying how latent world model MPC performs under different compute budgets.",
     href: "/research",
     name: "TickJEPA",
-    question: "How much computer does a learned drone controller need?",
+    question: "Will this computer fly the drone? Find out before you fly.",
+    // Updated 2026-11-29 to the paper's finding (the three-number test this replaced was the method the paper rejected).
     plain:
-      "A small learned world model plans the drone's motion twenty times a second, so the computer on board decides how much planning gets done. I am testing, in simulation with real computers timing the planner, whether three timing numbers predict how well the drone follows its path on a computer it was never tested on.",
-    status: "In progress · paper in preparation",
+      "A learned world model lets a drone plan by imagining its future. I timed that controller on real computers, from a Raspberry Pi to a desktop GPU, and found two cliffs where flights start to crash. TickJEPA, the open tool behind it, predicts which side a new computer lands on before it flies.",
+    status: "Paper and open-source code, November 2026",
+    repo: "https://github.com/gardlae/TickJEPA",
   },
 ];
 

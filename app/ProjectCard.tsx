@@ -34,6 +34,7 @@ export function ResearchCard({ item }: { item: ResearchItem }) {
       <h3>{item.href ? <a href={item.href}>{item.question ?? item.title}</a> : item.question ?? item.title}</h3>
       <p className="summary">{item.plain ?? item.summary}</p>
       {item.status && <p className="meta">{item.status}</p>}
+      {item.repo && <p className="meta"><a href={item.repo} rel="noreferrer" target="_blank">Code on GitHub →</a></p>}
     </article>
   );
 }
