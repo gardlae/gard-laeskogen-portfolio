@@ -29,6 +29,12 @@ Approved for public website: Yes
 | `servo-breadboard-full.jpg` (source: `IMG_0168.jpg`) | `analog-servo-controller` | Cover and homepage technical panel | Confirmed by Gard |
 | `servo-schematic.png` (source: `signal-2026-07-11-07-26-27-941_002.png`) | `analog-servo-controller` | Supporting | Confirmed by Gard |
 | `tieup-first-sketch.png` (source: `IMG_3466.PNG`) | `tieup-social-platform` | Cover | Confirmed by Gard |
+| `quadcopter-competition.jpg` (photo sent by Gard, cropped to 3:2) | `quadcopter-flight-control` | Cover | Sent by Gard for this project (2026-12-04) |
+| `quadcopter-test-rig.jpg` (Drive Labs/Lab2/HW_lab_2_Report/figures/`image12.jpg`, cropped) | `quadcopter-flight-control` | Supporting | Proposed 2026-12-04, needs Gard's confirmation |
+| `quadcopter-motor-test.jpg` (Drive Labs/Lab2/HW_lab_2_Report/figures/`image11.jpg`, cropped) | `quadcopter-flight-control` | Supporting | Proposed 2026-12-04, needs Gard's confirmation |
+| `quadcopter-ground-station.jpg` (Drive Labs/Lab 5/`WhatsApp Image 2026-11-20 at 5.51.02 PM.jpeg`) | `quadcopter-flight-control` | Supporting | Proposed 2026-12-04, needs Gard's confirmation |
+| `quadcopter-hover-flight.png` (Lab 5 report figure `d6_mod1_timeconstant.png`) | `quadcopter-flight-control` | Supporting | Proposed 2026-12-04, needs Gard's confirmation |
+| `quadcopter-takeoff-tilt.png` (Lab 5 log analysis `takeoff_tilt.png`) | `quadcopter-flight-control` | Supporting | Proposed 2026-12-04, needs Gard's confirmation |
 | `family-business.jpg` | Unused | None | Removed from public experience per Gard |
 
 ## Experience Images
