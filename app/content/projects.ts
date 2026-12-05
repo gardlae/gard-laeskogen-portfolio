@@ -12,7 +12,7 @@ export const allProjects: PortfolioProject[] = [
     context:
       "Team of four in the hardware labs of ME 236U at UC Berkeley. Over five labs we wrote the flight software for a 32-gram quadcopter in C++, one layer at a time: motor model, attitude estimation, attitude control, hover, and finally an autonomous run. The course ended with a flight competition in a netted cage: start the run with one button, then take off, fly forward over a 12 cm hurdle and land with no pilot input.",
     contribution:
-      "- Motor model: measured propeller speed against motor command with a tachometer, and thrust on a hinged rig, giving the force-to-PWM map every later lab used.\n- Attitude estimation: gyro bias calibration and a complementary filter fusing gyro and accelerometer (0.2 s time constant). After a full 3D motion test, roll and pitch came back within 0.006 rad.\n- Attitude control: cascaded rate and angle loops and a motor mixer. Pushing the angle loop to 0.1 s made the vehicle oscillate at 2.5 Hz. A third-order model with Routh-Hurwitz showed that about 0.1 s of motor lag explains it.\n- Hover: height from a range sensor, horizontal velocity from optical flow, and a velocity-to-attitude cascade. The flight logs showed the motors giving 19-25 % more thrust than the model and every take-off tipping 10-25° before leaving the ground.\n- Competition run: a timed sequence from one button press: 0.5 s spin-up with equal motors so it leaves the ground level, hold at 0.2 m, a smooth forward move with feed-forward, controlled descent and motor cut at touch-down. Added a height integral and rejection of range-sensor jumps at the hurdle edge.",
+      "- Motor model: measured propeller speed against motor command with a tachometer, and thrust on a hinged rig, giving the force-to-PWM map every later lab used.\n- Attitude estimation: gyro bias calibration and a complementary filter fusing gyro and accelerometer. After a full 3D motion test, roll and pitch came back within 0.006 rad.\n- Attitude control: cascaded rate and angle loops and a motor mixer. Pushing the angle loop to 0.1 s made the vehicle oscillate at 2.5 Hz. A third-order model with Routh-Hurwitz showed that about 0.1 s of motor lag explains it.\n- Hover: height from a range sensor, horizontal velocity from optical flow, and a velocity-to-attitude cascade.\n- Competition run: a timed sequence from one button press: 0.5 s spin-up with equal motors so it leaves the ground level, hold at 0.2 m, a smooth forward move with feed-forward, controlled descent and motor cut at touch-down. Added a height integral and rejection of range-sensor jumps at the hurdle edge.",
     outcome: "First place in the ME 236U flight competition, December 2026.",
     methods: [
       "C++",
@@ -23,9 +23,7 @@ export const allProjects: PortfolioProject[] = [
       "sensor fusion",
       "optical flow",
       "system identification",
-      "Routh-Hurwitz stability",
       "flight-log analysis",
-      "Python",
     ],
     cover: {
       kind: "image",
