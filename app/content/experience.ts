@@ -104,7 +104,7 @@ export const professionalExperience: ExperienceItem[] = [
       "Worked in small teams capable of completing extended missions in hostile environments.",
     ],
     impact: [
-      "Passed special forces selection, completed by fewer than 1% of candidates.",
+      "Passed selection, completed by fewer than 1% of candidates.",
       "Awarded first place in a competition focused on physical and technical skills.",
       "Developed expertise in rapid decision-making, teamwork, and resilience under extreme conditions.",
     ],
