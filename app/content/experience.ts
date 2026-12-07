@@ -97,7 +97,7 @@ export const professionalExperience: ExperienceItem[] = [
   },
   {
     period: "Aug 2022 - Aug 2023",
-    role: "Operator, Specialist", // the earlier site's title (user, 2026-11-19); the PDF CV says Paratrooper
+    role: "Operator, Specialist", // the earlier site's title (user, 2026-11-19)
     place: "Norwegian Armed Forces",
     location: "Norway",
     responsibilities: [
