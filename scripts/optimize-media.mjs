@@ -17,6 +17,12 @@ const sources = [
   "servo-breadboard-full.jpg",
   "servo-schematic.png",
   "tieup-first-sketch.png",
+  "quadcopter-competition.jpg",
+  "quadcopter-test-rig.jpg",
+  "quadcopter-motor-test.jpg",
+  "quadcopter-ground-station.jpg",
+  "quadcopter-hover-flight.png",
+  "quadcopter-takeoff-tilt.png",
 ];
 
 function run(command, args) {
